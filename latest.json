@@ -1,0 +1,8 @@
+{
+  "version": "1.0.0",
+  "build": 1,
+  "apk": "apk/guiadrive-1.0.0-1.apk",
+  "size": 50767470,
+  "sha256": "ff53dcd905dbe75b9be864f84d4170185f1cf00999f75230cc0b879ad3a08929",
+  "notes": "Primeira versão do app GuiaDrive para Android."
+}
